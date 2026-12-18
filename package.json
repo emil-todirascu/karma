@@ -498,7 +498,7 @@
     "karma-mocha": "2.0.1",
     "karma-mocha-reporter": "2.2.5",
     "karma-script-launcher": "1.0.0",
-    "mocha": "11.8.0",
+    "mocha": "12.0.3",
     "mocks": "0.0.15",
     "prettier": "3.10.2",
     "proxyquire": "2.1.3",

@@ -461,7 +461,7 @@
     "connect": "3.7.0",
     "di": "0.0.1",
     "dom-serialize": "2.2.1",
-    "glob": "14.0.9",
+    "glob": "15.0.8",
     "graceful-fs": "4.2.12",
     "http-proxy": "1.18.1",
     "isbinaryfile": "5.0.7",

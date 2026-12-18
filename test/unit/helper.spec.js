@@ -313,6 +313,14 @@ describe('helper', () => {
     it('should calculate right weight of pattern as worst glob set', () => {
       helper.mmPatternWeight('{**,*}').should.be.deep.equal([2, 1, 0, 0, 0, 0])
     })
+    it('should count glob sets that differ only in a magic segment', () => {
+      helper
+        .mmPatternWeight('*.{js,css}')
+        .should.be.deep.equal([2, 0, 1, 0, 0, 0])
+      helper
+        .mmPatternWeight('/base/**/*.{js,ts,jsx,tsx}')
+        .should.be.deep.equal([4, 1, 1, 0, 0, 0])
+    })
   })
 
   describe('saveOriginalArgs', () => {

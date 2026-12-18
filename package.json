@@ -457,7 +457,7 @@
   "dependencies": {
     "body-parser": "2.4.0",
     "braces": "3.0.3",
-    "chokidar": "5.0.0",
+    "chokidar": "6.0.1",
     "connect": "3.7.0",
     "di": "0.0.1",
     "dom-serialize": "2.2.1",
